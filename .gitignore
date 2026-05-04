@@ -1,0 +1,63 @@
+# Python / virtualenv
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+htmlcov/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Runtime data and generated results
+data/
+outputs/
+results/
+reports/
+artifacts/
+models/
+checkpoints/
+runs/
+mlruns/
+wandb/
+
+# Large/generated ML artifacts
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Generated figures and notebooks checkpoints
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
